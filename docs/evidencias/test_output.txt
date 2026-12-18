@@ -1,0 +1,14 @@
+00:00 +0: loading test/date_of_birth_field_test.dart
+00:00 +0: test/date_of_birth_field_test.dart: Funciones auxiliares formatearFecha usa dd/mm/aaaa con ceros a la izquierda
+00:00 +1: test/date_of_birth_field_test.dart: Funciones auxiliares calcularEdad tiene en cuenta si ya ha pasado el cumpleaños
+00:00 +2: test/date_of_birth_field_test.dart: Muestra la fecha inicial y la actualiza al elegir otra
+00:00 +3: test/date_of_birth_field_test.dart: Muestra la fecha inicial y la actualiza al elegir otra
+00:00 +4: test/date_of_birth_field_test.dart: Muestra la fecha inicial y la actualiza al elegir otra
+00:00 +5: test/widget_test.dart: Con los campos vacíos se muestran los errores
+00:01 +6: test/detalle_screen_test.dart: Se puede corregir la fecha con el mismo widget reutilizable
+00:01 +7: test/detalle_screen_test.dart: Se puede corregir la fecha con el mismo widget reutilizable
+00:01 +8: test/detalle_screen_test.dart: Se puede corregir la fecha con el mismo widget reutilizable
+00:01 +9: test/detalle_screen_test.dart: Se puede corregir la fecha con el mismo widget reutilizable
+00:01 +10: test/date_of_birth_field_test.dart: Al cancelar el calendario no cambia nada
+00:01 +11: test/widget_test.dart: Flujo completo con fecha de nacimiento devuelve "Confirmado"
+00:02 +12: All tests passed!

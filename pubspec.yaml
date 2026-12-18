@@ -1,0 +1,27 @@
+name: formularis_navegacio
+description: "RA2_1_Ac2 - Widget reutilizable de fecha de nacimiento (DateTime) y asset de fondo en Flutter."
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Traducciones de los widgets de Material (calendario en español).
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  # Recursos de la app: todas las imágenes de assets/images/ se empaquetan.
+  # (la barra final "/" indica una carpeta entera)
+  assets:
+    - assets/images/
